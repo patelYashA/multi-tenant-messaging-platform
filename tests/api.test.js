@@ -73,7 +73,7 @@ describe("Messaging API", () => {
       });
 
     expect(response.status).toBe(200);
-    expect(response.body.applied).toBe(true);
+    expect(response.body.data.applied).toBe(true);
   });
 
   test("should not expose another tenant's message", async () => {
